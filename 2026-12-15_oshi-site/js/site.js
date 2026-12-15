@@ -30,6 +30,7 @@
   }
 
   function renderSchedule(ul, rows) {
+    const SHOW = 5;
     const t = today();
     const week = ["日", "月", "火", "水", "木", "金", "土"];
     const upcoming = (rows || []).filter((r) => r.date >= t);
@@ -55,7 +56,20 @@
       if (isWeb(r.detail)) acts.append(el("a", { class: "chip", href: r.detail, target: "_blank", rel: "noopener" }, "くわしく"));
 
       li.append(date, body, acts);
+      if (ul.children.length >= SHOW) li.hidden = true;
       ul.append(li);
+    }
+    const rest = upcoming.length - SHOW;
+    if (rest > 0) {
+      const btn = el("button", { class: "more", type: "button", "aria-expanded": "false" }, `もっと見る（あと${rest}件）`);
+      btn.addEventListener("click", () => {
+        const open = btn.getAttribute("aria-expanded") === "true";
+        [...ul.children].forEach((li, i) => { if (i >= SHOW) li.hidden = open; });
+        btn.setAttribute("aria-expanded", String(!open));
+        btn.textContent = open ? `もっと見る（あと${rest}件）` : "閉じる";
+        if (open) ul.scrollIntoView({ block: "start", behavior: "smooth" });
+      });
+      ul.after(btn);
     }
   }
 
