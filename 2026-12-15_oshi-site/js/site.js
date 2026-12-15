@@ -201,21 +201,40 @@
       if (!g) groups.push((g = { name, items: [] }));
       g.items.push(p);
     }
+    const holders = [];
     for (const g of groups) {
       if (g.name) grid.append(el("h3", { class: "posts-title" }, g.name));
       const box = el("div", { class: "posts" });
       for (const p of g.items) {
         const id = p.url.match(/status\/(\d+)/)[1];
         const wrap = el("div", { class: "post" });
-        const bq = el("blockquote", { class: "twitter-tweet", "data-lang": "ja", "data-dnt": "true" });
-        bq.append(el("a", { href: `https://twitter.com/x/status/${id}` }, "X の投稿を見る"));
-        wrap.append(bq);
+        // 画面に近づいたものから1件ずつ読み込む（一度に全部読むと、スマホでとても遅くなるため）
+        const ph = el("div", { class: "x-ph", "data-id": id });
+        ph.append(el("a", { href: `https://x.com/i/status/${id}`, target: "_blank", rel: "noopener" }, "X の投稿を見る"));
+        wrap.append(ph);
         if (p.caption) wrap.append(el("p", {}, p.caption));
         box.append(wrap);
+        holders.push(ph);
       }
       grid.append(box);
     }
     const s = el("script", { src: "https://platform.twitter.com/widgets.js", async: "" });
+    s.onload = () => {
+      const tw = window.twttr;
+      if (!tw || !tw.widgets) return;
+      const show = (ph) => {
+        ph.classList.add("loading");
+        tw.widgets.createTweet(ph.dataset.id, ph, { lang: "ja", dnt: true, conversation: "none" }).then((w) => {
+          ph.classList.remove("loading");
+          if (w) { ph.classList.add("loaded"); const a = ph.querySelector(":scope > a"); if (a) a.remove(); }
+        });
+      };
+      if (!("IntersectionObserver" in window)) { holders.forEach(show); return; }
+      const io = new IntersectionObserver((ents) => {
+        for (const e of ents) if (e.isIntersecting) { io.unobserve(e.target); show(e.target); }
+      }, { rootMargin: "800px 0px" });
+      holders.forEach((ph) => io.observe(ph));
+    };
     document.body.append(s);
   }
 
