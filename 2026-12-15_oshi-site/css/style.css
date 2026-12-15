@@ -325,3 +325,8 @@ body { overflow-x: clip; }
   .oshi .credit { margin: 0; text-align: center; }
   .logo { font-size: .95rem; }
 }
+
+/* ヘッダーのグループ名（英字） */
+.hero h1.en { font-family: var(--font-en); font-style: italic; font-weight: 600; letter-spacing: .03em; font-size: clamp(44px, 8vw, 84px); line-height: 1.05; }
+.hero h1.en span { font-family: var(--font-body); font-style: normal; font-size: clamp(13px, 1.6vw, 16px); letter-spacing: .14em; margin-top: 10px; }
+@media (max-width: 720px) { .hero h1.en { font-size: 46px; } }
