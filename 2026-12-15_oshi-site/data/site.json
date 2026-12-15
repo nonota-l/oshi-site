@@ -12,14 +12,6 @@
     {
       "label": "ののかちゃんの Instagram",
       "url": "https://www.instagram.com/pastel__nonoka/"
-    },
-    {
-      "label": "パスクロ公式 X",
-      "url": "https://x.com/Pasclo_official"
-    },
-    {
-      "label": "スケジュール（TimeTree）",
-      "url": "https://timetreeapp.com/public_calendars/pastel_closet"
     }
   ],
   "profile": [
@@ -48,10 +40,6 @@
     {
       "year": "2026",
       "text": "8月27日、雛城ののか生誕祭2026（SHIBUYA VIDENT）"
-    },
-    {
-      "year": "2026",
-      "text": "10月11日、1周年ワンマンライブ（神田スクエアホール）"
     }
   ],
   "schedule": [
@@ -346,5 +334,47 @@
       "label": "TimeTree",
       "url": "https://timetreeapp.com/public_calendars/pastel_closet"
     }
-  ]
+  ],
+  "group_profile": [
+    {
+      "label": "グループ名",
+      "value": "Pastel Closet（パステルクローゼット／パスクロ）"
+    },
+    {
+      "label": "コンセプト",
+      "value": "開けるたび、トキメキあふれる"
+    },
+    {
+      "label": "デビュー",
+      "value": "2025年8月2日、TIF 2025（TOKYO IDOL FESTIVAL）"
+    },
+    {
+      "label": "メンバー",
+      "value": "8人"
+    },
+    {
+      "label": "なりたち",
+      "value": "アップダンスと HEROINES のコラボグループ"
+    }
+  ],
+  "group_timeline": [
+    {
+      "year": "2025",
+      "text": "8月2日、TIF 2025 でデビュー"
+    },
+    {
+      "year": "2025",
+      "text": "9月4日、集合アー写を公開"
+    },
+    {
+      "year": "2026",
+      "text": "10月11日、1周年ワンマンライブ『Pastel Story』（神田スクエアホール）"
+    }
+  ],
+  "oshi_photo": {
+    "image": "https://pbs.twimg.com/media/GxGAluSbwAA6dxG.jpg?format=jpg&name=large",
+    "alt": "雛城ののかのアー写",
+    "post": "https://x.com/Pasclo_official/status/1950481509623964037",
+    "credit": "パステルクローゼット公式 X（2025年7月30日 アー写）"
+  }
 }
