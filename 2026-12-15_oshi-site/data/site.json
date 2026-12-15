@@ -262,5 +262,89 @@
     "post": "https://x.com/Pasclo_official/status/2109269970370932866",
     "credit": "パステルクローゼット公式 X",
     "note": "2026年10月11日 1周年ワンマンライブ"
-  }
+  },
+  "members": [
+    {
+      "name": "幸野れいあ",
+      "color": "レッド",
+      "hex": "#e8525f",
+      "x": "https://x.com/Pastel_reia",
+      "instagram": "https://www.instagram.com/reia_pasclo/",
+      "tiktok": "https://www.tiktok.com/@pastel_reia"
+    },
+    {
+      "name": "仁科美都",
+      "color": "ホワイト",
+      "hex": "#ffffff",
+      "x": "https://x.com/Pastel_mitsu",
+      "instagram": "https://www.instagram.com/pastel_mitsu/",
+      "tiktok": "https://www.tiktok.com/@pastel_mitsu"
+    },
+    {
+      "name": "篠原さくら",
+      "color": "ピンク",
+      "hex": "#f59ac0",
+      "x": "https://x.com/Pastel_sakuraa_",
+      "instagram": "",
+      "tiktok": "https://www.tiktok.com/@pastel_sakura"
+    },
+    {
+      "name": "安斎みのり",
+      "color": "パープル",
+      "hex": "#a98ad8",
+      "x": "https://x.com/Pastel_minori",
+      "instagram": "https://www.instagram.com/pastel_minori/",
+      "tiktok": "https://www.tiktok.com/@pastel_minori"
+    },
+    {
+      "name": "花木舞花",
+      "color": "オレンジ",
+      "hex": "#f5a04a",
+      "x": "https://x.com/Pastel_Maika",
+      "instagram": "https://www.instagram.com/pastel_maika/",
+      "tiktok": ""
+    },
+    {
+      "name": "澄原夏帆",
+      "color": "グリーン",
+      "hex": "#7cc98a",
+      "x": "https://x.com/Pastel_kaho",
+      "instagram": "https://www.instagram.com/pastel_kaho/",
+      "tiktok": "https://www.tiktok.com/@pastel_kaho"
+    },
+    {
+      "name": "柑乃あい",
+      "color": "イエロー",
+      "hex": "#f2cf4a",
+      "x": "https://x.com/Pastel__ai",
+      "instagram": "https://www.instagram.com/ai_pasclo/",
+      "tiktok": "https://www.tiktok.com/@pastel_ai_"
+    },
+    {
+      "name": "雛城ののか",
+      "color": "ブルー",
+      "hex": "#7fb4f2",
+      "x": "https://x.com/Pastel_nonoka_",
+      "instagram": "https://www.instagram.com/pastel__nonoka/",
+      "tiktok": "https://www.tiktok.com/@pastel_nonoka"
+    }
+  ],
+  "group_links": [
+    {
+      "label": "X",
+      "url": "https://x.com/Pasclo_official"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/pasclo_official/"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@pasclo_official"
+    },
+    {
+      "label": "TimeTree",
+      "url": "https://timetreeapp.com/public_calendars/pastel_closet"
+    }
+  ]
 }
