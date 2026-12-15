@@ -17,9 +17,27 @@
     const news = document.getElementById("news");
     const profile = document.getElementById("profile");
     const timeline = document.getElementById("timeline");
-    if (!news && !profile && !timeline) return;
+    const links = document.getElementById("links");
+    if (!news && !profile && !timeline && !links) return;
 
     const data = await loadJSON("/data/site.json");
+
+    if (links) {
+      for (const l of data.links || []) {
+        const li = el("li");
+        // http・https のリンクだけを貼る。URL が空なら「準備中」と出す
+        if (/^https?:\/\//.test(l.url || "")) {
+          li.append(el("a", { href: l.url, target: "_blank", rel: "noopener" }, l.label));
+        } else {
+          li.append(el("span", {}, l.label + "（準備中）"));
+        }
+        links.append(li);
+      }
+    }
+
+    if (news && !(data.news || []).length) {
+      news.append(el("li", { class: "notice" }, "いまはお知らせはありません。"));
+    }
 
     if (news) {
       for (const n of data.news || []) {
@@ -57,6 +75,12 @@
     const filters = document.getElementById("filters");
     const box = document.getElementById("lightbox");
     const boxImg = box.querySelector("img");
+
+    if (!photos.length) {
+      const empty = document.getElementById("gallery-empty");
+      if (empty) empty.hidden = false;
+      return;
+    }
 
     const tags = ["すべて", ...new Set(photos.map((p) => p.tag).filter(Boolean))];
     let current = "すべて";
