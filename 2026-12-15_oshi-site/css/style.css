@@ -330,3 +330,10 @@ body { overflow-x: clip; }
 .hero h1.en { font-family: var(--font-en); font-style: italic; font-weight: 600; letter-spacing: .03em; font-size: clamp(44px, 8vw, 84px); line-height: 1.05; }
 .hero h1.en span { font-family: var(--font-body); font-style: normal; font-size: clamp(13px, 1.6vw, 16px); letter-spacing: .14em; margin-top: 10px; }
 @media (max-width: 720px) { .hero h1.en { font-size: 46px; } }
+
+/* メンバーの顔アイコン */
+.members li { display: flex; align-items: center; gap: 10px; }
+.m-body { min-width: 0; flex: 1; }
+.m-icon { flex: none; width: 58px; height: 58px; border-radius: 50%; overflow: hidden; border: 3px solid var(--mc); background: var(--blush); }
+.m-icon { background-color: var(--blush); background-repeat: no-repeat; background-size: 380% auto; background-position: 50% 10%; }
+@media (max-width: 600px) { .m-icon { width: 48px; height: 48px; } }
