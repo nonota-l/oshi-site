@@ -150,3 +150,10 @@ footer { text-align: center; color: var(--muted); font-size: .85rem; padding: 24
   .profile dd { margin-bottom: 8px; }
   .hero h1 { font-size: 1.5rem; }
 }
+
+.links { list-style: none; padding: 0; margin: 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.links a, .links span {
+  display: inline-block; padding: 8px 16px; border-radius: 999px;
+  border: 1px solid var(--accent); text-decoration: none; font-weight: 700;
+}
+.links span { border-color: var(--line); color: var(--muted); font-weight: 400; }
