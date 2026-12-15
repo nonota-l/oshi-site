@@ -96,9 +96,16 @@
     }
 
     if (box.schedule) {
-      renderSchedule(box.schedule, data.schedule);
-      const src = document.getElementById("schedule-source");
-      if (src && data.schedule_source) src.textContent = data.schedule_source;
+      // まず TimeTree から自動で読む。読めないときは site.json の予定を出す
+      let rows = data.schedule;
+      try {
+        const res = await fetch("/api/schedule");
+        if (res.ok) {
+          const live = await res.json();
+          if (Array.isArray(live.schedule) && live.schedule.length) rows = live.schedule;
+        }
+      } catch (e) { /* site.json の予定を使う */ }
+      renderSchedule(box.schedule, rows);
     }
 
     if (box.profile) {
