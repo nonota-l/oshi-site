@@ -223,3 +223,35 @@ footer {
 /* ときめきを少しだけ：名前のまわりのきらめき */
 .hero-en::before, .hero-en::after { content: "✦"; font-style: normal; font-size: .7em; color: var(--rose-deep); margin: 0 .6em; vertical-align: .15em; }
 body { background: radial-gradient(1200px 500px at 50% 0, #fbe9ea 0, transparent 70%), var(--blush); }
+
+/* ライブの予定：最初の5件だけ、残りは「もっと見る」で */
+.schedule li { padding: 9px 4px; }
+.schedule li[hidden] { display: none; }
+.schedule li:not([hidden]):has(+ li[hidden]) { border-bottom: 0; }
+.more {
+  display: block; margin: 12px auto 4px; padding: 8px 22px; border-radius: 999px;
+  font: inherit; font-size: .86rem; font-weight: 700; cursor: pointer;
+  background: var(--white); color: var(--ink); border: 1px solid var(--ink);
+}
+.more:hover { background: var(--rose); border-color: var(--rose-deep); }
+@media (max-width: 600px) {
+  .schedule li { gap: 4px 10px; padding: 8px 2px; }
+  .schedule .date b { font-size: 1.3rem; }
+  .schedule .title { font-size: .92rem; line-height: 1.4; }
+  .schedule .meta { font-size: .78rem; }
+  .schedule .acts { gap: 5px; }
+  .schedule .chip { padding: 3px 11px; font-size: .74rem; }
+}
+
+/* トップの写真：画面の端から端まで */
+body { overflow-x: clip; }
+.hero-photo {
+  margin: -26px calc(50% - 50vw) 0; border-radius: 0; box-shadow: none;
+}
+.hero-photo img { aspect-ratio: auto; width: 100%; height: clamp(320px, 72vh, 760px); object-fit: cover; object-position: center 68%; }
+.hero-card { margin-top: -90px; }
+@media (max-width: 720px) {
+  .hero-photo { border-radius: 0; }
+  .hero-photo img { height: clamp(280px, 62vh, 560px); }
+  .hero-card { margin-top: -48px; }
+}
