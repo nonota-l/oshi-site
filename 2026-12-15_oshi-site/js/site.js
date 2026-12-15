@@ -69,9 +69,21 @@
     if (box.links) renderLinks(box.links, data.links);
     if (box["hero-links"]) renderLinks(box["hero-links"], (data.links || []).slice(0, 2));
 
-    if (box["hero-photo"] && data.hero_image) {
-      const img = el("img", { src: data.hero_image, alt: data.hero_alt || "" });
-      box["hero-photo"].replaceChildren(img);
+    // トップの写真：X の画像をそのまま表示し、元の投稿へのリンクと出所を付ける
+    const hero = data.hero || {};
+    if (box["hero-photo"] && isWeb(hero.image)) {
+      const img = box["hero-photo"].querySelector("img");
+      img.src = hero.image;
+      img.alt = hero.alt || "";
+      if (isWeb(hero.post)) box["hero-photo"].href = hero.post;
+      box["hero-photo"].hidden = false;
+      const credit = document.getElementById("hero-credit");
+      if (credit && hero.credit) {
+        credit.append(document.createTextNode("写真："));
+        credit.append(isWeb(hero.post) ? el("a", { href: hero.post, target: "_blank", rel: "noopener" }, hero.credit) : el("span", {}, hero.credit));
+        if (hero.note) credit.append(document.createTextNode(`（${hero.note}）`));
+        credit.hidden = false;
+      }
     }
 
     if (box.news) {
