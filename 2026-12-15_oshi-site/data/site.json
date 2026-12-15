@@ -1,19 +1,41 @@
 {
-  "news": [
-    { "date": "2026-12-20", "text": "〔例：新しい曲が出ます〕", "url": "" },
-    { "date": "2026-12-01", "text": "〔例：ライブの日程が発表されました〕", "url": "" }
+  "news": [],
+  "links": [
+    {
+      "label": "公式 X（パスクロ）",
+      "url": "https://x.com/Pasclo_official"
+    },
+    {
+      "label": "スケジュール（TimeTree）",
+      "url": "https://timetreeapp.com/public_calendars/pastel_closet"
+    }
   ],
   "profile": [
-    { "label": "名前", "value": "雛城ののか（ひなき ののか）" },
-    { "label": "誕生日", "value": "2007年8月1日" },
-    { "label": "グループ", "value": "パステルクローゼット" },
-    { "label": "メンバーカラー", "value": "ブルー" },
-    { "label": "好きなもの", "value": "〔例：いちご、猫〕" },
-    { "label": "推しポイント", "value": "〔自分の言葉で〕" }
+    {
+      "label": "名前",
+      "value": "雛城ののか（ひなき ののか）"
+    },
+    {
+      "label": "誕生日",
+      "value": "2007年8月1日"
+    },
+    {
+      "label": "グループ",
+      "value": "パステルクローゼット（アップダンスと HEROINES のコラボグループ）"
+    },
+    {
+      "label": "メンバーカラー",
+      "value": "ブルー"
+    },
+    {
+      "label": "推しポイント",
+      "value": "グループの歌姫。とても上手な歌声と、キレのあるダンス。そして、誰からも愛される可愛い顔。"
+    }
   ],
   "timeline": [
-    { "year": "2020", "text": "〔例：デビュー〕" },
-    { "year": "2023", "text": "〔例：初めての単独ライブ〕" },
-    { "year": "2026", "text": "〔例：ドラマに初出演〕" }
+    {
+      "year": "2025",
+      "text": "8月2日、TIF 2025（TOKYO IDOL FESTIVAL）でデビュー"
+    }
   ]
 }
