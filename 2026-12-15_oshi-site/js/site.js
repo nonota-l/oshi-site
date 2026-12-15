@@ -141,6 +141,10 @@
       if (isWeb(m.icon)) {
         const a = el("a", { class: "m-icon", href: isWeb(m.icon_post) ? m.icon_post : m.icon, target: "_blank", rel: "noopener", "aria-label": `${m.name}のアー写（公式 X）` });
         a.style.backgroundImage = `url("${m.icon}")`;
+        // 顔（写真の中の位置％）がアイコンのまん中に来るように、一人ずつ位置を合わせる
+        const Z = 4.5, R = 1.5, [fx, fy] = m.icon_face || [50, 18];
+        a.style.backgroundSize = `${Z * 100}% auto`;
+        a.style.backgroundPosition = `${((Z * fx / 100 - 0.5) / (Z - 1)) * 100}% ${((Z * R * fy / 100 - 0.5) / (Z * R - 1)) * 100}%`;
         li.append(a);
       }
       li.append(body); mb.append(li);
