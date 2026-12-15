@@ -255,3 +255,20 @@ body { overflow-x: clip; }
   .hero-photo img { height: clamp(280px, 62vh, 560px); }
   .hero-card { margin-top: -48px; }
 }
+
+/* パスクロのメンバー */
+.group-lead { margin: 0 0 12px; text-align: center; }
+.group-links { list-style: none; padding: 0; margin: 0 0 18px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.group-links a { display: inline-block; padding: 5px 15px; border-radius: 999px; background: var(--ink); color: var(--white); text-decoration: none; font-size: .82rem; font-weight: 700; }
+.group-links a:hover { background: var(--rose-ink); }
+.members { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.members li { border: 1px solid var(--line); border-top: 4px solid var(--mc); border-radius: 14px; padding: 12px 12px 10px; background: var(--white); }
+.members li.me { background: var(--blush); border-color: var(--mc); }
+.m-head { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.m-head b { font-size: .98rem; color: var(--ink); }
+.m-head small { font-size: .74rem; color: var(--muted); }
+.m-dot { width: 11px; height: 11px; border-radius: 50%; background: var(--mc); border: 1px solid rgba(0,0,0,.18); flex: none; }
+.m-sns { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+.m-sns a { display: inline-block; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-size: .72rem; font-weight: 700; }
+.m-sns a:hover { background: var(--rose); border-color: var(--rose-deep); }
+@media (max-width: 860px) { .members { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
