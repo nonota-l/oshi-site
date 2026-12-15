@@ -197,6 +197,11 @@
       "detail": "https://timetr.ee/p/pastel_closet/3097933699552186679"
     }
   ],
-  "hero_image": "",
-  "hero_alt": ""
+  "hero": {
+    "image": "https://pbs.twimg.com/media/HUWh2r3aUAAahWJ?format=jpg&name=large",
+    "alt": "1周年ワンマンライブ『Pastel Story』の会場。紙吹雪が舞うステージ",
+    "post": "https://x.com/Pasclo_official/status/2109269970370932866",
+    "credit": "パステルクローゼット公式 X",
+    "note": "2026年10月11日 1周年ワンマンライブ"
+  }
 }
