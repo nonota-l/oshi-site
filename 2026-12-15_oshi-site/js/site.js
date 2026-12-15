@@ -81,7 +81,7 @@
     const data = await loadJSON("/data/site.json");
 
     if (box.links) renderLinks(box.links, data.links);
-    if (box["hero-links"]) renderLinks(box["hero-links"], (data.links || []).slice(0, 2));
+    if (box["hero-links"]) renderLinks(box["hero-links"], (data.group_links || []).filter((l) => l.label !== "TimeTree").map((l) => ({ label: `公式 ${l.label}`, url: l.url })));
 
     // トップの写真：X の画像をそのまま表示し、元の投稿へのリンクと出所を付ける
     const hero = data.hero || {};
@@ -143,11 +143,30 @@
       for (const p of data.profile || []) box.profile.append(el("dt", {}, p.label), el("dd", {}, p.value));
     }
 
-    if (box.timeline) {
-      for (const t of data.timeline || []) {
+    const fillTimeline = (ul, rows) => {
+      for (const t of rows || []) {
         const li = el("li");
         li.append(el("span", { class: "year" }, t.year), document.createTextNode(t.text));
-        box.timeline.append(li);
+        ul.append(li);
+      }
+    };
+    if (box.timeline) fillTimeline(box.timeline, data.timeline);
+    const gt = document.getElementById("group-timeline");
+    if (gt) fillTimeline(gt, data.group_timeline);
+    const gp = document.getElementById("group-profile");
+    if (gp) for (const p of data.group_profile || []) gp.append(el("dt", {}, p.label), el("dd", {}, p.value));
+
+    // 推しメンの写真
+    const op = document.getElementById("oshi-photo"), o = data.oshi_photo || {};
+    if (op && isWeb(o.image)) {
+      const img = op.querySelector("img");
+      img.src = o.image; img.alt = o.alt || "";
+      if (isWeb(o.post)) op.href = o.post;
+      op.hidden = false;
+      const oc = document.getElementById("oshi-credit");
+      if (oc && o.credit) {
+        oc.append(document.createTextNode("写真："), isWeb(o.post) ? el("a", { href: o.post, target: "_blank", rel: "noopener" }, o.credit) : el("span", {}, o.credit));
+        oc.hidden = false;
       }
     }
   }
