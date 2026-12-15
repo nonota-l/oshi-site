@@ -45,5 +45,146 @@
       "year": "2026",
       "text": "10月11日、1周年ワンマンライブ（神田スクエアホール）"
     }
-  ]
+  ],
+  "schedule_source": "TimeTree（パスクロ公式）から 2026-12-15 に写しました",
+  "schedule": [
+    {
+      "date": "2026-12-15",
+      "title": "SORAIRO",
+      "place": "日暮里ネコシアター",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/sorairo_vol0",
+      "detail": "https://timetr.ee/p/pastel_closet/3098186234770821877"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "あいらんど 2026",
+      "place": "duo MUSIC EXCHANGE",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/iDLAND2026thankyou",
+      "detail": "https://timetr.ee/p/pastel_closet/3097933961293533886"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "CDリリースイベント",
+      "place": "都内",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3119103748191097034"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "mini TIF Xmas Special!!",
+      "place": "GARDEN 新木場 FACTORY",
+      "kind": "対バン",
+      "ticket": "https://tiget.net/events/539818",
+      "detail": "https://timetr.ee/p/pastel_closet/3105130440579945277"
+    },
+    {
+      "date": "2026-12-19",
+      "title": "IDOL ∞ INFINITY Christmas SP 2026",
+      "place": "EBiS 303",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/idol_infinity_christmas_sp_2026",
+      "detail": "https://timetr.ee/p/pastel_closet/3109579314354787173"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "YORU-FES vol.12",
+      "place": "KT Zepp Yokohama",
+      "kind": "対バン",
+      "ticket": "https://t-dv.com/1220yorufes",
+      "detail": "https://timetr.ee/p/pastel_closet/3097934097381921741"
+    },
+    {
+      "date": "2026-12-20",
+      "title": "CDリリースイベント",
+      "place": "都内",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3120273086415704544"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "インターネットサイン会",
+      "place": "",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3119104288425841346"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "CDリリースイベント",
+      "place": "都内",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3119104714927837286"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "HEROINES X’mas 2026",
+      "place": "Kanadevia Hall",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/HEROINES-Xmas-26122425",
+      "detail": "https://timetr.ee/p/pastel_closet/3097872097306022670"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "CDリリースイベント（仮）",
+      "place": "都内",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3120273840341848756"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Appare! CHRISTMAS 2026",
+      "place": "品川",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/Appare_CHRISTMAS_2026",
+      "detail": "https://timetr.ee/p/pastel_closet/3115467171724333461"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "LEADING PREMIUM",
+      "place": "渋谷周辺",
+      "kind": "対バン",
+      "ticket": "https://ticketvillage.jp/events/13925",
+      "detail": "https://timetr.ee/p/pastel_closet/3071704167845532417"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "CDリリースイベント（仮）",
+      "place": "都内",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3120274043924976606"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "CDリリースイベント",
+      "place": "千葉",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3119105557454458946"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "HEROINES COUNTDOWN EVE!",
+      "place": "Kanadevia Hall",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/HEROINESCOUNTDOWNEVE261230",
+      "detail": "https://timetr.ee/p/pastel_closet/3116995494313006028"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "HEROINES COUNTDOWN 26/27",
+      "place": "Kanadevia Hall",
+      "kind": "対バン",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3097933699552186679"
+    }
+  ],
+  "hero_image": "",
+  "hero_alt": ""
 }
