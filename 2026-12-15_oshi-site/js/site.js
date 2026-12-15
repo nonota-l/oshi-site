@@ -122,6 +122,23 @@
       renderSchedule(box.schedule, rows);
     }
 
+    const gl = document.getElementById("group-links");
+    if (gl) for (const l of data.group_links || []) {
+      if (!isWeb(l.url)) continue;
+      const li = el("li"); li.append(el("a", { href: l.url, target: "_blank", rel: "noopener" }, `公式 ${l.label}`)); gl.append(li);
+    }
+    const mb = document.getElementById("members");
+    if (mb) for (const m of data.members || []) {
+      const li = el("li", { class: m.name === "雛城ののか" ? "me" : "" });
+      li.style.setProperty("--mc", m.hex || "#ccc");
+      const head = el("div", { class: "m-head" });
+      head.append(el("span", { class: "m-dot", "aria-hidden": "true" }), el("b", {}, m.name), el("small", {}, m.color));
+      const sns = el("div", { class: "m-sns" });
+      for (const [k, label] of [["x", "X"], ["instagram", "Instagram"], ["tiktok", "TikTok"]]) {
+        if (isWeb(m[k])) sns.append(el("a", { href: m[k], target: "_blank", rel: "noopener", "aria-label": `${m.name}の${label}` }, label));
+      }
+      li.append(head, sns); mb.append(li);
+    }
     if (box.profile) {
       for (const p of data.profile || []) box.profile.append(el("dt", {}, p.label), el("dd", {}, p.value));
     }
