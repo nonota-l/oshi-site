@@ -259,8 +259,12 @@
       "x": "https://x.com/Pastel_reia",
       "instagram": "https://www.instagram.com/reia_pasclo/",
       "tiktok": "https://www.tiktok.com/@pastel_reia",
-      "icon": "https://pbs.twimg.com/media/Gw8I4TJaUAAYIYe.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1949786933535887714"
+      "icon": "https://pbs.twimg.com/media/Gw8I4TJaUAAYIYe.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1949786933535887714",
+      "icon_face": [
+        47,
+        18
+      ]
     },
     {
       "name": "仁科美都",
@@ -269,8 +273,12 @@
       "x": "https://x.com/Pastel_mitsu",
       "instagram": "https://www.instagram.com/pastel_mitsu/",
       "tiktok": "https://www.tiktok.com/@pastel_mitsu",
-      "icon": "https://pbs.twimg.com/media/GxA3AH3bAAAOuRU.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1950119121380626579"
+      "icon": "https://pbs.twimg.com/media/GxA3AH3bAAAOuRU.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1950119121380626579",
+      "icon_face": [
+        50.5,
+        18.5
+      ]
     },
     {
       "name": "篠原さくら",
@@ -279,8 +287,12 @@
       "x": "https://x.com/Pastel_sakuraa_",
       "instagram": "",
       "tiktok": "https://www.tiktok.com/@pastel_sakura",
-      "icon": "https://pbs.twimg.com/media/Gw71iy7bgAAtIek.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1949765684562739248"
+      "icon": "https://pbs.twimg.com/media/Gw71iy7bgAAtIek.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1949765684562739248",
+      "icon_face": [
+        47.5,
+        19
+      ]
     },
     {
       "name": "安斎みのり",
@@ -289,8 +301,12 @@
       "x": "https://x.com/Pastel_minori",
       "instagram": "https://www.instagram.com/pastel_minori/",
       "tiktok": "https://www.tiktok.com/@pastel_minori",
-      "icon": "https://pbs.twimg.com/media/GxLKLVcb0AAfDVS.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1950843897627943324"
+      "icon": "https://pbs.twimg.com/media/GxLKLVcb0AAfDVS.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1950843897627943324",
+      "icon_face": [
+        48.5,
+        18
+      ]
     },
     {
       "name": "花木舞花",
@@ -299,8 +315,12 @@
       "x": "https://x.com/Pastel_Maika",
       "instagram": "https://www.instagram.com/pastel_maika/",
       "tiktok": "https://www.tiktok.com/@maikasan_p",
-      "icon": "https://pbs.twimg.com/media/GxGcDanbgAAzVc4.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1950511704267464973"
+      "icon": "https://pbs.twimg.com/media/GxGcDanbgAAzVc4.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1950511704267464973",
+      "icon_face": [
+        49.5,
+        18.5
+      ]
     },
     {
       "name": "澄原夏帆",
@@ -309,8 +329,12 @@
       "x": "https://x.com/Pastel_kaho",
       "instagram": "https://www.instagram.com/pastel_kaho/",
       "tiktok": "https://www.tiktok.com/@pastel_kaho",
-      "icon": "https://pbs.twimg.com/media/GxBSdvKaoAABCi6.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1950149319287287990"
+      "icon": "https://pbs.twimg.com/media/GxBSdvKaoAABCi6.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1950149319287287990",
+      "icon_face": [
+        51,
+        18
+      ]
     },
     {
       "name": "柑乃あい",
@@ -319,8 +343,12 @@
       "x": "https://x.com/Pastel__ai",
       "instagram": "https://www.instagram.com/ai_pasclo/",
       "tiktok": "https://www.tiktok.com/@pastel_ai_",
-      "icon": "https://pbs.twimg.com/media/GxLlpYtbUAE6Vx2.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1950874098038682079"
+      "icon": "https://pbs.twimg.com/media/GxLlpYtbUAE6Vx2.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1950874098038682079",
+      "icon_face": [
+        51,
+        17.8
+      ]
     },
     {
       "name": "雛城ののか",
@@ -329,8 +357,12 @@
       "x": "https://x.com/Pastel_nonoka_",
       "instagram": "https://www.instagram.com/pastel__nonoka/",
       "tiktok": "https://www.tiktok.com/@pastel_nonoka",
-      "icon": "https://pbs.twimg.com/media/GxGAluSbwAA6dxG.jpg?format=jpg&name=small",
-      "icon_post": "https://x.com/Pasclo_official/status/1950481509623964037"
+      "icon": "https://pbs.twimg.com/media/GxGAluSbwAA6dxG.jpg?format=jpg&name=medium",
+      "icon_post": "https://x.com/Pasclo_official/status/1950481509623964037",
+      "icon_face": [
+        48,
+        18
+      ]
     }
   ],
   "group_links": [
