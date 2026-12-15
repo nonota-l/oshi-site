@@ -272,3 +272,35 @@ body { overflow-x: clip; }
 .m-sns a { display: inline-block; padding: 2px 9px; border-radius: 999px; border: 1px solid var(--ink); color: var(--ink); text-decoration: none; font-size: .72rem; font-weight: 700; }
 .m-sns a:hover { background: var(--rose); border-color: var(--rose-deep); }
 @media (max-width: 860px) { .members { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* トップ：文字を写真の上に重ねる */
+.hero { position: relative; }
+.hero-photo { position: relative; }
+.hero-photo::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(to bottom, rgba(20,14,22,.05) 30%, rgba(20,14,22,.62) 100%);
+}
+.hero-photo:not([hidden]) ~ .hero-card {
+  position: absolute; left: 50%; bottom: 7%; transform: translateX(-50%);
+  margin: 0; width: min(92%, 640px); padding: 0;
+  background: none; box-shadow: none; color: #fff;
+  text-shadow: 0 2px 14px rgba(0,0,0,.45);
+}
+.hero-photo:not([hidden]) ~ .hero-card::before { filter: invert(1); margin-top: 0; }
+.hero-photo:not([hidden]) ~ .hero-card .hero-en,
+.hero-photo:not([hidden]) ~ .hero-card h1,
+.hero-photo:not([hidden]) ~ .hero-card h1 span { color: #fff; }
+.hero-photo:not([hidden]) ~ .hero-card .hero-en::before,
+.hero-photo:not([hidden]) ~ .hero-card .hero-en::after { color: #ffd6dc; }
+.hero-photo:not([hidden]) ~ .hero-card .hero-tag { color: #fff; border-color: rgba(255,255,255,.85); background: rgba(127,180,242,.35); text-shadow: none; }
+.hero-photo:not([hidden]) ~ .hero-card .links a { background: rgba(255,255,255,.92); color: var(--ink); border-color: #fff; text-shadow: none; }
+.hero-photo:not([hidden]) ~ .credit {
+  position: absolute; right: calc(50% - 50vw + 12px); bottom: 8px; margin: 0;
+  color: rgba(255,255,255,.85); font-size: .7rem; text-shadow: 0 1px 4px rgba(0,0,0,.6);
+}
+.hero-photo:not([hidden]) ~ .credit a { color: inherit; }
+@media (max-width: 720px) {
+  .hero-photo img { height: clamp(420px, 78vh, 640px); }
+  .hero-photo:not([hidden]) ~ .hero-card { bottom: 12%; }
+  .hero-photo:not([hidden]) ~ .credit { left: 0; right: 0; text-align: center; bottom: 6px; }
+}
