@@ -2,6 +2,7 @@
 // GET  ?page=top        … 承認ずみのコメントを新しい順に返す
 // POST {page,name,body} … コメントを「承認待ち」で保存する
 // 必要な設定：D1 のバインド名 DB。ロボットよけを使うなら TURNSTILE_SECRET（シークレット）。
+// メールで知らせるなら RESEND_API_KEY（シークレット）と NOTIFY_EMAIL（送り先。公開の場所には書かない）。
 
 const PAGE_RE = /^[a-z0-9-]{1,40}$/;
 
@@ -23,7 +24,7 @@ export async function onRequestGet({ request, env }) {
   return json({ comments: results });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   if (!env.DB) return json({ error: "データベースがつながっていません。" }, 503);
 
   let input;
@@ -58,5 +59,20 @@ export async function onRequestPost({ request, env }) {
   await env.DB.prepare("INSERT INTO comments (page, name, body) VALUES (?, ?, ?)")
     .bind(page, name, body)
     .run();
+  // 承認待ちのコメントが来たことを、メールで知らせる（失敗してもコメントの保存には影響させない）
+  if (env.RESEND_API_KEY && env.NOTIFY_EMAIL) {
+    const site = new URL(request.url).origin;
+    const send = fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
+      body: JSON.stringify({
+        from: env.NOTIFY_FROM || "Pastel Closet 応援サイト <onboarding@resend.dev>",
+        to: [env.NOTIFY_EMAIL],
+        subject: `【応援サイト】新しいコメント（${page}）`,
+        text: `新しいコメントが届きました。承認するまでサイトには出ません。\n\nページ：${page}\nニックネーム：${name}\n\n${body}\n\n承認はこちら：${site}/admin.html`,
+      }),
+    }).catch(() => {});
+    if (typeof waitUntil === "function") waitUntil(send); else await send;
+  }
   return json({ ok: true }, 201);
 }
