@@ -58,7 +58,6 @@
       "text": "10月11日、1周年ワンマンライブ（神田スクエアホール）"
     }
   ],
-  "schedule_source": "TimeTree（パスクロ公式）から 2026-12-15 に写しました",
   "schedule": [
     {
       "date": "2026-12-15",
@@ -195,6 +194,70 @@
       "kind": "対バン",
       "ticket": "",
       "detail": "https://timetr.ee/p/pastel_closet/3097933699552186679"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "ライブ予定",
+      "place": "都内",
+      "kind": "対バン",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3097872393709096999"
+    },
+    {
+      "date": "2027-01-09",
+      "title": "ライブ予定",
+      "place": "都内",
+      "kind": "対バン",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3119833465550607232"
+    },
+    {
+      "date": "2027-01-11",
+      "title": "TIF 成人式 2027",
+      "place": "神田明神ホール",
+      "kind": "対バン",
+      "ticket": "https://tiget.net/events/540753",
+      "detail": "https://timetr.ee/p/pastel_closet/3098187046377033923"
+    },
+    {
+      "date": "2027-01-15",
+      "title": "＃キュープリ -Queen&Princess-",
+      "place": "ステラボール",
+      "kind": "対バン",
+      "ticket": "https://ticketdive.com/event/queen_princess0115",
+      "detail": "https://timetr.ee/p/pastel_closet/3113055682879098888"
+    },
+    {
+      "date": "2027-01-19",
+      "title": "UTAGE FES Vol.6",
+      "place": "新宿",
+      "kind": "対バン",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3121412076929880421"
+    },
+    {
+      "date": "2027-01-20",
+      "title": "柑乃あい生誕祭2027",
+      "place": "SHIBUYA VIDENT",
+      "kind": "単独・主催",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3086606795280814129"
+    },
+    {
+      "date": "2027-01-23",
+      "title": "ライブ予定（仮）",
+      "place": "都内",
+      "kind": "対バン",
+      "ticket": "",
+      "detail": "https://timetr.ee/p/pastel_closet/3121412723767054860"
+    },
+    {
+      "date": "2027-01-26",
+      "title": "KAWAII PARTY DX CIRCUIT!!",
+      "place": "渋谷複数会場",
+      "kind": "対バン",
+      "ticket": "https://t-dv.com/KP_0126",
+      "detail": "https://timetr.ee/p/pastel_closet/3097872567730770857"
     }
   ],
   "hero": {
