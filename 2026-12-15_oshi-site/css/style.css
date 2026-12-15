@@ -340,3 +340,7 @@ body { overflow-x: clip; }
 
 /* 写真ページ：いちばん上（1周年ワンマン）をピン留めのように見せる */
 #gallery:not([data-src]) > .posts-title:first-child::before { content: "📌 ピン留め"; display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border-radius: 999px; background: var(--ink); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .06em; vertical-align: middle; }
+/* X の投稿：読み込むまでの枠 */
+.x-ph { min-height: 260px; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 12px; background: var(--blush); }
+.x-ph.loading::before { content: "読み込み中…"; font-size: .85em; opacity: .6; margin-bottom: 6px; }
+.x-ph.loaded { min-height: 0; display: block; background: none; }
