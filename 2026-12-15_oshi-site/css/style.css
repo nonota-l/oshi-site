@@ -337,3 +337,6 @@ body { overflow-x: clip; }
 .m-icon { flex: none; width: 58px; height: 58px; border-radius: 50%; overflow: hidden; border: 3px solid var(--mc); background: var(--blush); }
 .m-icon { background-color: var(--blush); background-repeat: no-repeat; background-size: 380% auto; background-position: 50% 10%; }
 @media (max-width: 600px) { .m-icon { width: 48px; height: 48px; } }
+
+/* 写真ページ：いちばん上（1周年ワンマン）をピン留めのように見せる */
+#gallery:not([data-src]) > .posts-title:first-child::before { content: "📌 ピン留め"; display: inline-block; margin: 0 8px 4px 0; padding: 2px 10px; border-radius: 999px; background: var(--ink); color: #fff; font-size: .72rem; font-weight: 700; letter-spacing: .06em; vertical-align: middle; }
