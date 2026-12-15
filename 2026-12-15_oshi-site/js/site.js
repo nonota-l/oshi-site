@@ -125,7 +125,7 @@
   async function renderGallery() {
     const grid = document.getElementById("gallery");
     if (!grid) return;
-    const posts = (await loadJSON("/data/gallery.json")).filter((p) =>
+    const posts = (await loadJSON(grid.dataset.src || "/data/gallery.json")).filter((p) =>
       /^https:\/\/(x|twitter)\.com\/[A-Za-z0-9_]+\/status\/\d+/.test(p.url || "")
     );
     if (!posts.length) {
