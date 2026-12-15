@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>写真｜雛城ののか応援サイト</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">雛城ののか<span>応援サイト</span></a>
+      <nav class="nav">
+        <a href="/">トップ</a>
+        <a href="/profile.html">プロフィール</a>
+        <a href="/gallery.html" aria-current="page">写真</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h2>写真</h2>
+    <p class="notice">自分で撮った写真だけを載せています。</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="gallery"></div>
+
+    <h2>コメント</h2>
+    <div class="card comments" data-comments="gallery"></div>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="写真を大きく見る">
+    <button type="button" aria-label="閉じる">×</button>
+    <img alt="">
+  </div>
+
+  <footer>© 〔あなたのニックネーム〕 ／ 非公式ファンサイト</footer>
+
+  <script src="/js/site.js"></script>
+  <script src="/js/comments.js"></script>
+</body>
+</html>

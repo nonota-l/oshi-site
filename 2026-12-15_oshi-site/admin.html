@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>コメントの管理</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="/">雛城ののか<span>応援サイト</span></a>
+      <nav class="nav"><a href="/admin.html" aria-current="page">コメントの管理</a></nav>
+    </div>
+  </header>
+
+  <main class="comments">
+    <h2>コメントの管理</h2>
+    <div class="card">
+      <form id="login">
+        <div>
+          <label for="token">合言葉（Cloudflare に入れた ADMIN_TOKEN）</label>
+          <input id="token" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="btn" type="submit">ひらく</button>
+        <p class="notice">合言葉はこのタブを閉じると忘れます。</p>
+      </form>
+    </div>
+
+    <div id="panel" hidden>
+      <div class="filters" id="tabs">
+        <button type="button" data-status="pending" aria-pressed="true">承認待ち</button>
+        <button type="button" data-status="approved" aria-pressed="false">表示中</button>
+        <button type="button" data-status="hidden" aria-pressed="false">非表示</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+      <div class="card"><ul class="comment-list" id="list"></ul></div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const KEY = "oshi-admin-token";
+      const login = document.getElementById("login");
+      const tokenInput = document.getElementById("token");
+      const panel = document.getElementById("panel");
+      const list = document.getElementById("list");
+      const statusEl = document.getElementById("status");
+      let current = "pending";
+
+      const token = () => sessionStorage.getItem(KEY) || "";
+      function setStatus(t, kind) { statusEl.textContent = t; statusEl.className = "status" + (kind ? " " + kind : ""); }
+
+      async function api(method, query, body) {
+        const res = await fetch("/api/admin/comments" + (query || ""), {
+          method,
+          headers: { "Authorization": "Bearer " + token(), "Content-Type": "application/json" },
+          body: body ? JSON.stringify(body) : undefined,
+        });
+        const data = await res.json().catch(() => ({}));
+        if (res.status === 401) { sessionStorage.removeItem(KEY); panel.hidden = true; }
+        if (!res.ok) throw new Error(data.error || "うまくいきませんでした。");
+        return data;
+      }
+
+      async function load() {
+        setStatus("読みこみ中…");
+        try {
+          const { comments } = await api("GET", "?status=" + current);
+          list.replaceChildren();
+          if (!comments.length) {
+            const li = document.createElement("li"); li.className = "notice"; li.textContent = "ありません。"; list.append(li);
+          }
+          for (const c of comments) {
+            const li = document.createElement("li");
+            const meta = document.createElement("div"); meta.className = "meta";
+            meta.textContent = `#${c.id} ・ ページ：${c.page} ・ ${c.name} ・ ${c.created_at}（UTC）`;
+            const p = document.createElement("p"); p.textContent = c.body;
+            const actions = document.createElement("div"); actions.style.cssText = "display:flex;gap:8px;margin-top:8px";
+            if (c.status !== "approved") actions.append(button("表示する", "approve", c.id, ""));
+            if (c.status !== "hidden") actions.append(button("非表示にする", "hide", c.id, "secondary"));
+            li.append(meta, p, actions);
+            list.append(li);
+          }
+          panel.hidden = false;
+          setStatus("");
+        } catch (e) { setStatus(e.message, "err"); }
+      }
+
+      function button(label, action, id, cls) {
+        const b = document.createElement("button");
+        b.type = "button"; b.className = "btn " + cls; b.textContent = label;
+        b.addEventListener("click", async () => {
+          b.disabled = true;
+          try { await api("POST", "", { id, action }); await load(); setStatus("変えました。", "ok"); }
+          catch (e) { setStatus(e.message, "err"); b.disabled = false; }
+        });
+        return b;
+      }
+
+      login.addEventListener("submit", (e) => {
+        e.preventDefault();
+        sessionStorage.setItem(KEY, tokenInput.value);
+        tokenInput.value = "";
+        load();
+      });
+
+      document.getElementById("tabs").addEventListener("click", (e) => {
+        const b = e.target.closest("button"); if (!b) return;
+        current = b.dataset.status;
+        document.querySelectorAll("#tabs button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+        load();
+      });
+
+      if (token()) load();
+    })();
+  </script>
+</body>
+</html>
