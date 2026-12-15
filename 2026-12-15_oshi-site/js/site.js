@@ -137,7 +137,13 @@
       for (const [k, label] of [["x", "X"], ["instagram", "Instagram"], ["tiktok", "TikTok"]]) {
         if (isWeb(m[k])) sns.append(el("a", { href: m[k], target: "_blank", rel: "noopener", "aria-label": `${m.name}の${label}` }, label));
       }
-      li.append(head, sns); mb.append(li);
+      const body = el("div", { class: "m-body" }); body.append(head, sns);
+      if (isWeb(m.icon)) {
+        const a = el("a", { class: "m-icon", href: isWeb(m.icon_post) ? m.icon_post : m.icon, target: "_blank", rel: "noopener", "aria-label": `${m.name}のアー写（公式 X）` });
+        a.style.backgroundImage = `url("${m.icon}")`;
+        li.append(a);
+      }
+      li.append(body); mb.append(li);
     }
     if (box.profile) {
       for (const p of data.profile || []) box.profile.append(el("dt", {}, p.label), el("dd", {}, p.value));
