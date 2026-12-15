@@ -4,21 +4,22 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="google-site-verification" content="eufg3sSI7dqZbdxIpySUyzj3VzFvuXGNvaK5X70Pcy0" />
-  <meta name="description" content="雛城ののか（ひなき ののか）ちゃんを応援する非公式ファンサイト。パステルクローゼット（パスクロ）ブルー担当。プロフィール・あゆみ・メンバー・ライブの予定をまとめています。">
+  <meta name="description" content="パステルクローゼット（パスクロ）を応援する非公式ファンサイト。グループの紹介・8人のメンバーと SNS・ライブの予定と、推しメンの雛城ののかちゃんのことをまとめています。">
   <link rel="canonical" href="https://oshi-site.pages.dev/">
-  <meta property="og:title" content="雛城ののか応援サイト">
-  <meta property="og:description" content="雛城ののか（ひなき ののか）ちゃんを応援する非公式ファンサイト。パステルクローゼット（パスクロ）ブルー担当。プロフィール・あゆみ・メンバー・ライブの予定をまとめています。">
+  <meta property="og:title" content="パステルクローゼット応援サイト">
+  <meta property="og:description" content="パステルクローゼット（パスクロ）を応援する非公式ファンサイト。グループの紹介・8人のメンバーと SNS・ライブの予定と、推しメンの雛城ののかちゃんのことをまとめています。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oshi-site.pages.dev/">
-  <title>雛城ののか応援サイト</title>
+  <title>パステルクローゼット応援サイト</title>
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="inner">
-      <a class="logo" href="/">雛城ののか<span>応援サイト</span></a>
+      <a class="logo" href="/">パステルクローゼット<span>応援サイト</span></a>
       <nav class="nav">
         <a href="/" aria-current="page">トップ</a>
+        <a href="/#oshi">ののか</a>
         <a href="/gallery.html">写真</a>
         <a href="/artist.html">アー写</a>
       </nav>
@@ -31,46 +32,55 @@
         <img alt="" referrerpolicy="no-referrer">
       </a>
       <div class="hero-card">
-        <p class="hero-en">Hinaki Nonoka</p>
-        <h1>雛城ののか<span>ちゃんを応援するサイト</span></h1>
-        <p class="hero-tag">Pastel Closet ・ ブルー担当</p>
+        <p class="hero-en">Pastel Closet</p>
+        <h1>パステルクローゼット<span>を応援するサイト</span></h1>
+        <p class="hero-tag">開けるたび、トキメキあふれる</p>
         <ul class="links" id="hero-links"></ul>
       </div>
       <p class="credit" id="hero-credit" hidden></p>
     </section>
 
-    <h2>プロフィール</h2>
+    <h2>パステルクローゼットとは</h2>
     <div class="card">
-      <dl class="profile" id="profile"></dl>
+      <dl class="profile" id="group-profile"></dl>
     </div>
 
-    <h2>あゆみ</h2>
+    <h2>メンバー</h2>
     <div class="card">
-      <ul class="timeline" id="timeline"></ul>
-    </div>
-
-    <h2>パスクロのメンバー</h2>
-    <div class="card">
-      <p class="group-lead">Pastel Closet（パステルクローゼット）は8人のグループです。みんなのことも応援してね。</p>
-      <ul class="group-links" id="group-links"></ul>
+      <p class="group-lead">8人それぞれの SNS です。みんなのことも応援してね。</p>
       <ul class="members" id="members"></ul>
+    </div>
+
+    <h2>グループのあゆみ</h2>
+    <div class="card">
+      <ul class="timeline" id="group-timeline"></ul>
     </div>
 
     <h2>ライブの予定</h2>
     <div class="card">
       <ul class="news" id="news"></ul>
       <ul class="schedule" id="schedule"></ul>
-      <p class="notice">予定は、パスクロ公式の TimeTree をもとに載せています。</p>
+      <p class="notice">予定は、<a href="https://timetreeapp.com/public_calendars/pastel_closet" target="_blank" rel="noopener">パスクロ公式の TimeTree</a> をもとに載せています。</p>
     </div>
 
-    <h2>公式のリンク</h2>
-    <div class="card">
-      <ul class="links" id="links"></ul>
+    <h2 id="oshi">わたしの推しメン</h2>
+    <div class="card oshi">
+      <a class="oshi-photo" id="oshi-photo" target="_blank" rel="noopener" hidden><img alt="" referrerpolicy="no-referrer"></a>
+      <div class="oshi-body">
+        <p class="oshi-en">Hinaki Nonoka</p>
+        <p class="oshi-name">雛城ののか<small>ブルー担当</small></p>
+        <dl class="profile" id="profile"></dl>
+        <h3 class="oshi-sub">ののかちゃんのあゆみ</h3>
+        <ul class="timeline" id="timeline"></ul>
+        <ul class="links" id="links"></ul>
+        <p class="notice oshi-more">ののかちゃんの<a href="/gallery.html">写真</a>と<a href="/artist.html">アー写</a>もまとめています。</p>
+      </div>
+      <p class="credit" id="oshi-credit" hidden></p>
     </div>
 
     <h2>このサイトについて</h2>
     <div class="card">
-      <p>ののかちゃんのことを、もっといろんな人に知ってほしいと思って作りました。</p>
+      <p>パステルクローゼットのことを、もっといろんな人に知ってほしいと思って作りました。推しは雛城ののかちゃんです。</p>
       <p class="notice">ファンが個人で作っているサイトです。公式とは関係ありません。</p>
     </div>
 
