@@ -114,14 +114,27 @@
       if (empty) empty.hidden = false;
       return;
     }
+    // group（見出し）ごとにまとめる。並びは JSON に書いた順
+    const groups = [];
     for (const p of posts) {
-      const id = p.url.match(/status\/(\d+)/)[1];
-      const wrap = el("div", { class: "post" });
-      const bq = el("blockquote", { class: "twitter-tweet", "data-lang": "ja", "data-dnt": "true" });
-      bq.append(el("a", { href: `https://twitter.com/x/status/${id}` }, "X の投稿を見る"));
-      wrap.append(bq);
-      if (p.caption) wrap.append(el("p", {}, p.caption));
-      grid.append(wrap);
+      const name = p.group || "";
+      let g = groups.find((x) => x.name === name);
+      if (!g) groups.push((g = { name, items: [] }));
+      g.items.push(p);
+    }
+    for (const g of groups) {
+      if (g.name) grid.append(el("h3", { class: "posts-title" }, g.name));
+      const box = el("div", { class: "posts" });
+      for (const p of g.items) {
+        const id = p.url.match(/status\/(\d+)/)[1];
+        const wrap = el("div", { class: "post" });
+        const bq = el("blockquote", { class: "twitter-tweet", "data-lang": "ja", "data-dnt": "true" });
+        bq.append(el("a", { href: `https://twitter.com/x/status/${id}` }, "X の投稿を見る"));
+        wrap.append(bq);
+        if (p.caption) wrap.append(el("p", {}, p.caption));
+        box.append(wrap);
+      }
+      grid.append(box);
     }
     const s = el("script", { src: "https://platform.twitter.com/widgets.js", async: "" });
     document.body.append(s);
